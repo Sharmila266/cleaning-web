@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">BlueShine</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="plan.html">Plans</a></li>
+        <li class="nav-item"><a class="nav-link active" href="projectdetails.html">Project</a></li>
+      </ul>
+
+      <input class="form-control w-25" placeholder="Search here...">
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <img src="IMAGES/home.jpg" class="img-fluid" alt="IMAGES">
+       
+ <div class="container text-center text-dark">
+       <h3>From start to shine.</h3>
+    <p>Our work speaks spotless results</p>
+  </div>
+</section>
+
+<!-- PROJECT INFO -->
+<div class="container" >
+  <div class="row text-center mb-4">
+ <h4>Residential Cleaning</h4>
+ <br>
+    <div class="col-6 col-md-3">
+      <h6>Client</h6>
+      <p>The Alvarez Family</p>
+    </div>
+
+    <div class="col-6 col-md-3">
+      <h6>Location</h6>
+      <p>Single-Family Home</p>
+    </div>
+
+    <div class="col-6 col-md-3">
+      <h6>Service Type</h6>
+      <p>One-Time Deep Cleaning</p>
+    </div>
+
+    <div class="col-6 col-md-3">
+      <h6>Duration</h6>
+      <p>8 Hours</p>
+    </div>
+
+  </div>
+</div>
+
+<!-- BEFORE / AFTER -->
+<div class="container text-center">
+  <div class="row g-4">
+
+    <div class="col-md-6">
+      <h6>Before</h6>
+      <img src="IMAGES/before.jpg" class="img-fluid rounded shadow" id="tog">
+    </div>
+
+    <div class="col-md-6">
+      <h6>After</h6>
+      <img src="IMAGES/after.jpg" class="img-fluid rounded shadow" id="tog">
+    </div>
+
+  </div>
+</div>
+
+<!-- TOGGLE BUTTON -->
+<div class="text-center my-3">
+  <button class="btn btn-primary" onclick="toggleImages()">Toggle View</button>
+</div>
+
+<!-- OVERVIEW -->
+<div class="container my-5">
+  <div class="row align-items-center">
+
+    <div class="col-lg-8">
+      <h6>Project Overview</h6>
+      <p>
+        The Alvarez family needed a thorough deep cleaning service.
+        Over time, dirt and clutter accumulated across key areas.
+        Our team provided a fresh, clean and organized living space.
+      </p>
+    </div>
+
+    <div class="col-lg-4">
+      <img src="IMAGES/over.jpg" class="img-fluid rounded">
+    </div>
+
+  </div>
+</div>
+
+<!-- CHALLENGES & SOLUTIONS -->
+<div class="container" id="sol">
+  <div class="row">
+
+    <div class="col-md-12 text-center">
+      <h6>Challenges</h6>
+      <ul>
+        <li>Cluttered spaces, Absolutely love this service! Clean and fresh home , Declutter and organize</li>
+        <li>Outdated furniture , Absolutely love this service! Clean and fresh home , Replace worn items</li>
+        <li>Dust buildup , Absolutely love this service! Clean and fresh home , Deep cleaning</li>
+        <li>Poor lighting , Absolutely love this service! Clean and fresh home , Improve lighting </li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- TESTIMONIAL -->
+<div class="container text-center my-5">
+  <h6>Our Service</h6>
+  <p>"Absolutely love this service! Clean and fresh home."</p>
+
+  <img src="IMAGES/ser.jpg" class="img-fluid rounded-circle mt-3" id="imge">
+</div>
+
+<section>
+   <img src="IMAGES/foot1.png" width="40%"  height="150px;">
+</section>
+
+<!-- Footer -->
+<footer class="bg-light pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-6 col-md-3">
+        <h6>Company</h6>
+        <p>About us</p>
+        <p>Careers</p>
+        <p>Team</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h6>Contact</h6>
+        <p>Help & Support</p>
+        <p>Partner with us</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h6>Legal</h6>
+        <p>Terms</p>
+        <p>Privacy</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h6>Information</h6>
+        <p>Location</p>
+        <p>Email</p>
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center">
+      <p>For better experience, download the app now</p>
+      <img src="IMAGES/foot.png">
+     
+    </div>
+  </div>
+</footer>
+
+
+<script src="CSS/JS/script.js"></script>
+</body>
+</html>

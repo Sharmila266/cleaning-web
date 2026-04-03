@@ -1,0 +1,210 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 40px;
+}
+
+/* Hero */
+.hero {
+  height: 450px;
+}
+.hero img{
+      width: 100%;
+      margin: 15px;
+       height: 300px;
+}
+.service-card{
+  border: none;
+  box-shadow: 2px 2px 2px #a6a4a4;
+}
+
+
+/* Cards */
+.service-card img {
+  border-radius: 10px 10px 0 0;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* Features */
+.feature-icon {
+  font-size: 40px;
+  color: #01050b;
+}
+#sol ul{
+  list-style: none;
+}
+#tog{
+  height: 400px;
+}
+.park{
+    border: none;
+    box-shadow: 3px 2px 2px 2px #acaaaa;
+ 
+   padding: 15px;
+   border-radius: 20px;
+}
+.park .card{
+  border: none;
+}
+#imge{
+  height: 250px;
+  padding: 10px;
+  box-shadow: 2px 2px 2px 1px #afadad;
+}
+.custom-img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Service Cards */
+.service-card {
+  text-align: center;
+  padding: 15px;
+  height: 400px;
+}
+
+.service-card img {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.service-card img:hover {
+  transform: scale(1.05);
+}
+
+/* Footer */
+footer p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+#listt ul{
+  list-style: none;
+}
+
+
+/* ICONS */
+.icon-box {
+  font-size: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* VIDEO */
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-small {
+    height: 30vh;
+  }
+}
+/* Contact Cards */
+.contact-box {
+  background: #0d5db8;
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* Form Section */
+.contact-section {
+  background: #0d5db8;
+}
+
+.form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+/* Button */
+.btn-primary {
+  border-radius: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .form-box {
+    padding: 20px;
+  }
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* HERO */
+
+
+/* PRICING */
+.pricing-section {
+ 
+  padding-bottom: 50px;
+}
+
+.plan-card {
+  background: white;
+  
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* FEATURED PLAN */
+.featured {
+ background: #4673b6;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* LIST */
+.plan-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.plan-card li {
+  margin: 10px 0;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .pricing-section {
+    margin-top: -50px;
+  }
+
+  .featured {
+    transform: scale(1);
+  }
+}
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* IMAGES */
+img {
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+img:hover {
+  transform: scale(1.05);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hero {
+    height: 180px;
+  }
+}
